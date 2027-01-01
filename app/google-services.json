@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "575538652113",
+    "project_id": "wevlo-push-5c1f1",
+    "storage_bucket": "wevlo-push-5c1f1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575538652113:android:5440cbc32f9b0a4ed6b6f0",
+        "android_client_info": {
+          "package_name": "com.samiul.goponroom"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP2YYugj_QVVU6utHZ9PtGZK4AZWECHro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:575538652113:android:316356f85355eafad6b6f0",
+        "android_client_info": {
+          "package_name": "com.samiul.pushdemo"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCP2YYugj_QVVU6utHZ9PtGZK4AZWECHro"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
